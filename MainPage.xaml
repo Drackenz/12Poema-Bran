@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<FlyoutPage
+    x:Class="Ejercicio12Poema_Bran.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <FlyoutPage.Flyout>
+        <ContentPage Title="Poema">
+            <VerticalStackLayout Padding="25">
+
+                <Label
+                    Text="Poema"
+                    FontSize="26"
+                    HorizontalOptions="Center" />
+
+                <Label
+                    Text="Cultivo una rosa blanca,
+en junio como en enero,
+para el amigo sincero
+que me da su mano franca."
+                    FontSize="20" />
+
+            </VerticalStackLayout>
+        </ContentPage>
+    </FlyoutPage.Flyout>
+
+    <FlyoutPage.Detail>
+        <ContentPage Title="Detalle">
+            <VerticalStackLayout
+                Padding="30"
+                VerticalOptions="Center">
+
+                <Label
+                    Text="Nombre del poema:"
+                    FontSize="22"
+                    HorizontalOptions="Center" />
+
+                <Label
+                    Text="Cultivo una rosa blanca"
+                    FontSize="26"
+                    HorizontalOptions="Center" />
+
+                <Label
+                    Text="Autor:"
+                    FontSize="22"
+                    HorizontalOptions="Center" />
+
+                <Label
+                    Text="Jose Marti"
+                    FontSize="26"
+                    HorizontalOptions="Center" />
+
+            </VerticalStackLayout>
+        </ContentPage>
+    </FlyoutPage.Detail>
+
+</FlyoutPage>
